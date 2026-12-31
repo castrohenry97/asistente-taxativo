@@ -1,0 +1,21 @@
+name: Comparar acuerdos anteriores
+on:
+  push:
+    branches: [comparar-acuerdos]
+permissions:
+  contents: write
+jobs:
+  comparar:
+    if: github.actor != 'github-actions[bot]'
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - run: |
+          B=https://marn.gob.gt/wp-content/uploads/2026/03
+          curl -fsSL -A "AsistenteTaxativo/0.1" -o comparacion/204-2019.pdf $B/Acuerdo-Ministerial-No.-204-2019.pdf
+          curl -fsSL -A "AsistenteTaxativo/0.1" -o comparacion/264-2019.pdf $B/Acuerdo-Ministerial-No.-264-2019-Reforma-AM-204-2019.pdf
+          file comparacion/*.pdf
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add comparacion && git commit -m "Acuerdos anteriores para comparar" && git push
