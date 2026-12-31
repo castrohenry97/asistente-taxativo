@@ -224,6 +224,12 @@ def leer_listado(ruta):
             f[k] = re.sub(r"\s+", " ", f[k]).replace("*", "").replace("\\'", "'").removeprefix("(CIIU) ").strip()
         f["desc"] = re.sub(r"\s*Ratificación\. Vigencia\..*$", "", f["desc"])
         f["ciiu"] = f["ciiu"].strip("*")
+        if re.fullmatch(r"\d{3,4}", f["unidad"]):              # fila corrida una columna en el propio PDF
+            f["ciiu"], f["unidad"], f["factor"] = f["unidad"], f["factor"], ""
+            m = re.fullmatch(r"Área de (Hect\w+) agrícola", f["unidad"])
+            if m:
+                f["unidad"], f["factor"] = m[1], "Área de producción agrícola"
+                f["desc"] = f["desc"].replace("producción y producción Cosecha", "producción y cosecha")
         f["id"] = f"{f['sector'][:2]}{f['sub'][:1]}-{f['no']}"
         f["rango"] = {c: interpretar(r) for c, r in f["lim"].items()}
     return filas, avisos

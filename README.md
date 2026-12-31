@@ -1,8 +1,10 @@
 # Asistente taxativo
 
-Herramienta de apoyo para consultores ambientales en Guatemala. No sustituye el criterio del consultor ni la resolución del MARN.
+App instalable para consultores ambientales en Guatemala. Ayuda a taxar proyectos y a auditar expedientes con el listado taxativo y el RECSA. Propone y sustenta: el criterio es del consultor y la categoría la resuelve el MARN.
 
-En prueba: `buscar.py` busca las normas en el sitio oficial del MARN, corrobora que sean las correctas, las descarga y las convierte a markdown. `extraer.py` lee las tablas del PDF.
+- `index.html`, `estilos.css`, `reglas.js`, `app.js`, `sw.js`: la app. Al cambiar cualquiera, subir `VERSION` en `sw.js`.
+- `buscar.py`, `extraer.py`: buscan las normas en el sitio del MARN, las corroboran y las convierten. Corren cada día en GitHub Actions. Al corregir la lectura, subir `LECTOR` en `buscar.py`.
+- `normas/`: resultado en markdown y en datos, con el historial de cambios.
+- `normas/lecturas-264-2019.json`: lecturas de apoyo del acuerdo anterior para las filas contradictorias.
 
-    pip install -r requirements.txt
-    python buscar.py
+Los proyectos se guardan solo en el dispositivo de cada persona.

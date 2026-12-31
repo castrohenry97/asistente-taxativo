@@ -29,7 +29,7 @@ DOCS = [
 VIGILAR = ["taxativo", "acuerdo ministerial", "acuerdo gubernativo", "RECSA", "reforma"]
 
 
-LECTOR = 2      # subir al corregir extraer.py: vuelve a convertir sin anunciar un cambio legal
+LECTOR = 3      # subir al corregir extraer.py: vuelve a convertir sin anunciar un cambio legal
 
 
 def pedir(url, intentos=3):
