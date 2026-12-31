@@ -29,6 +29,9 @@ DOCS = [
 VIGILAR = ["taxativo", "acuerdo ministerial", "acuerdo gubernativo", "RECSA", "reforma"]
 
 
+LECTOR = 2      # subir al corregir extraer.py: vuelve a convertir sin anunciar un cambio legal
+
+
 def pedir(url, intentos=3):
     for i in range(intentos):
         try:
@@ -182,7 +185,8 @@ def main():
         c = cand[d["k"]][0]
         datos, _, final = pedir(c["url"])
         sha = hashlib.sha256(datos).hexdigest()
-        if sha in (e.get("sha"), e.get("pendiente", {}).get("sha")):
+        mismo = sha == e.get("sha")
+        if e.get("lector") == LECTOR and (mismo or sha == e.get("pendiente", {}).get("sha")):
             e.pop("alerta", None)
             print(f"{d['n']}: sin cambios")
             continue
@@ -203,10 +207,11 @@ def main():
         cam = []
         if filas and viejo.exists():
             cam = comparar(json.loads(viejo.read_text("utf-8"))["filas"], filas)
-            if len(cam) > len(filas) * 0.4:
+            if not mismo and len(cam) > len(filas) * 0.4:
                 mal.append(f"{len(cam)} diferencias: demasiadas para aplicarlas sin revisión")
         if mal:
             e["pendiente"] = {"sha": sha, "url": c["url"], "fecha": c["fecha"], "motivos": mal}
+            e["lector"] = LECTOR
             e["estado"] = "por verificar" if e.get("sha") else "sin datos"
             print(f"{d['n']}: POR VERIFICAR, no se aplicó: {'; '.join(mal)}")
             continue
@@ -217,8 +222,11 @@ def main():
         if filas:
             viejo.write_text(json.dumps({"num": num, "url": c["url"], "sha": sha, "filas": filas, "avisos": av}, ensure_ascii=False), "utf-8")
         nuevo = not e.get("sha")
-        e.update(sha=sha, num=num, url=c["url"], fecha=c["fecha"], filas=len(filas), avisos=len(av), estado="vigente", aplicado=ahora)
+        e.update(sha=sha, num=num, url=c["url"], fecha=c["fecha"], filas=len(filas), avisos=len(av), estado="vigente", aplicado=ahora, lector=LECTOR)
         e.pop("pendiente", None), e.pop("alerta", None)
+        if mismo:
+            print(f"{d['n']}: mismo documento, reconvertido con el lector {LECTOR}; {len(cam)} lecturas corregidas")
+            continue
         est["historial"].insert(0, {"cuando": ahora, "doc": d["n"], "num": num, "url": c["url"], "primera": nuevo, "cambios": cam})
         print(f"{d['n']}: {'primera carga' if nuevo else 'ACTUALIZADO'} ({num}), {len(filas)} filas, {len(av)} avisos, {len(cam)} cambios")
     if est["vistos"]:

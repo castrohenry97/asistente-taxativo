@@ -61,6 +61,20 @@ def repartir(ls, ys, inicio_pagina, prosa=False):
     return ls[:j], gr[::-1]
 
 
+def reparar(ws, x0):
+    """Límites que el PDF trae partidos ('< =10', '<= 120') o pegados a otro texto ('>5/negrita]')."""
+    out = []
+    for w in ws:
+        a = out[-1] if out else None
+        if a and a["x0"] >= x0 and re.fullmatch(r"\*?[<>]=?", a["text"]) and abs(a["top"] - w["top"]) < 2 \
+                and re.match(r"=?\d", w["text"]) and 0 <= w["x0"] - a["x1"] < 12:
+            a.update(text=a["text"] + w["text"], x1=w["x1"])
+            continue
+        m = re.fullmatch(r"(\*?[<>]=?[\d.,]*\d)([^\d.,*].*)", w["text"])
+        out.append(dict(w, text=m[1]) if m and w["x0"] >= x0 else dict(w))
+    return out
+
+
 def disposicion(ws):
     """Posición de las columnas según el encabezado de la página; si no hay, la habitual."""
     filas = defaultdict(list)
@@ -90,6 +104,7 @@ def leer_listado(ruta):
         for np, p in enumerate(d.pages, 1):
             ws = p.extract_words(x_tolerance=1.5, y_tolerance=2)
             xt, xl, completa = disposicion(ws)
+            ws = reparar(ws, xl[0] - 4)
             if not completa:
                 avisos.append({"pag": np, "tipo": "columnas_cortadas",
                                "texto": f"La página solo muestra {len(xl)} de 10 columnas de límites: la categoría A no es visible."})
@@ -194,7 +209,7 @@ def leer_listado(ruta):
                     j = min(range(len(xl)), key=lambda j: abs(xl[j] - w["x0"]))
                     vecino = any(v is not w and abs(v["top"] - w["top"]) < 2 and re.search(r"[A-Za-z]{2}", v["text"])
                                  and -1 < min(abs(v["x0"] - w["x1"]), abs(w["x0"] - v["x1"])) < 6 for v in b)
-                    if m and not vecino:
+                    if m and (m[1] or not vecino):
                         cat = CATS[j // 2]
                         r = f["lim"].setdefault(cat, {})
                         lado = "min" if j % 2 == 0 else "max"
@@ -216,7 +231,7 @@ def leer_listado(ruta):
 
 def leer_registro(ruta):
     """Listado de actividades de registro (CR): tabla con bordes, salvo donde la página la corta."""
-    filas, sector, xs = [], "", None
+    filas, notas, xs = [], [], None
     with pdfplumber.open(ruta) as d:
         for p in d.pages:                                    # posición de las 7 columnas
             for t in p.find_tables():
@@ -227,17 +242,28 @@ def leer_registro(ruta):
             ws = [w for w in p.extract_words() if xs and xs[0] - 2 < w["x0"] < xs[-1]]
             if not ws:
                 continue
-            t = p.extract_table({"vertical_strategy": "explicit", "explicit_vertical_lines": xs, "horizontal_strategy": "lines",
-                                 "explicit_horizontal_lines": [min(w["top"] for w in ws) - 3, max(w["bottom"] for w in ws) + 3]}) or []
-            for i, r in enumerate(t):
+            tb = p.find_table({"vertical_strategy": "explicit", "explicit_vertical_lines": xs, "horizontal_strategy": "lines",
+                                 "explicit_horizontal_lines": [min(w["top"] for w in ws) - 3, max(w["bottom"] for w in ws) + 3]})
+            if not tb:
+                continue
+            for i, (r, fila) in enumerate(zip(tb.extract(), tb.rows)):
                 c = [re.sub(r"\s+", " ", x or "").strip() for x in r]
                 todo = " ".join(filter(None, c))
                 if not todo:
                     continue
+                x0, y0, x1, y1 = fila.bbox
+                banda = " ".join(t for _, t in lineas([w for w in ws if y0 <= (w["top"] + w["bottom"]) / 2 <= y1]))
+                if i and filas and c[6] and not any(c[:6]) and not re.search(r"Min|Categor", c[6]):
+                    filas[-1]["_l"] += " " + c[6]            # celda de límites dividida: nota de esa misma fila
+                    continue
+                if i and not c[0].isdigit():                 # a media página no hay filas partidas: es encabezado o nota
+                    if filas and re.search(r"[a-z]{4}", banda) and not re.search(r"Min\b|SECTOR|Categor", banda):
+                        notas.append((np, y0, banda))
+                    continue
                 if re.search(r"SECTOR|CATEGOR[IÍ]A|DESCRIPCI|ECON[OÓ]MICA|MEDIDA|IMPACTO|\bMin\b", todo) and not c[0].isdigit():
                     continue
                 if re.fullmatch(r"\d{1,3}", c[0]):
-                    f = {"pag": np, "sector": "", "y": None, "sub": "", "no": int(c[0]), "act": c[1], "desc": c[2], "factor": c[3],
+                    f = {"pag": np, "sector": "", "y": (np, fila.bbox[1]), "sub": "", "no": int(c[0]), "act": c[1], "desc": c[2], "factor": c[3],
                          "unidad": c[4], "ciiu": c[5].replace(" ", ""), "lim": {}, "nota": "", "corte": False, "_l": c[6]}
                     filas.append(f)
                 elif filas:                                  # continuación de una fila partida
@@ -258,13 +284,19 @@ def leer_registro(ruta):
         f["sector"] = titulos[ix] if ix < len(titulos) else f"Sector {ix + 1}"
         for x in f.pop("_l").split():
             m = LIM.fullmatch(x)
-            if m:
+            if m and not f["nota"]:                          # un número dentro de la nota no es el límite
                 f["lim"].setdefault("CR", {})["min" if m[1] in (">", ">=") else "max"] = {"v": numero(m[2]), "s": m[1] or "", "t": x}
             else:
                 f["nota"] += x + " "
-        f.pop("y"), f.update(nota=f["nota"].strip(), rango={c: interpretar(z) for c, z in f["lim"].items()})
+        f.update(nota=f["nota"].strip(), rango={c: interpretar(z) for c, z in f["lim"].items()})
+    for np, y, t in notas:                                   # la nota va bajo el título del sector: rige para sus filas
+        sig = next((f for f in filas if f["y"] > (np, y)), None)
+        for f in filas:
+            if sig and f["sector"] == sig["sector"] and f["y"] > (np, y):
+                f["nota"] = f"{f['nota']} {t}".strip()
     n = {}
     for f in filas:
+        f.pop("y")
         n.setdefault(f["sector"], len(n) + 1)
         f["id"] = f"CR{n[f['sector']]:02d}-{f['no']}"
     return filas
