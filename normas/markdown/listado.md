@@ -19,7 +19,7 @@
 | 3 | Cultivo de frutas tropicales y subtropicales. (0122) | Siembra, producción y cosecha de banano. | Área de producción agrícola | Hectárea |  |  | ≤ 35 | > 35 a ≤ 500 | > 500 |  | 2 |
 | 4 | Cultivo de frutas tropicales y subtropicales. (0122) | Siembra, producción y cosecha de plátano. | Área de producción agrícola | Hectárea |  | ≤ 35 | > 35 |  |  |  | 2 |
 | 5 | Cultivo de plantas con las que se preparan bebidas. (0127) | Siembra, producción y Cosecha de té. | Área de producción agrícola | Hectárea |  | > 45 |  |  |  |  | 2 |
-| 6 | C ultivo de frutos (<=45) | Siembra, producción y producción Cosecha de palma de aceite. | Área de Hectárea agrícola | 0126 |  | > 45 | > 500 |  |  | >500 oleaginosos.; ⚠ C con PGA no tiene máximo y luego sigue B2 | 2 |
+| 6 | C ultivo de frutos (<=45) | Siembra, producción y producción Cosecha de palma de aceite. | Área de Hectárea agrícola | 0126 |  | > 45 | ⚠ 500 y >500 |  |  | oleaginosos.; ⚠ B2: 500 y >500 | 2 |
 | 7 | Cultivo de cereales (excepto arroz), legumbres y semillas oleaginosas. (0111) | Siembra, producción y cosecha de soya. | Área de producción agrícola | Hectárea | ≤ 45 |  | > 45 a ≤ 300 | > 300 |  |  | 2 |
 | 8 | Cultivo de tabaco (0115) | Siembra, producción y cosecha de tabaco. | Área de producción agrícola | Hectárea | ≤ 10 | > 10 a ≤ 20 | > 20 |  |  |  | 2 |
 
@@ -819,7 +819,7 @@
 | 12 | Transporte de pasajeros por vías de navegación interiores; Transporte de carga por vías de navegación interiores. (5021;5022) | Empresas de transporte vía acuático motorizados. | Cantidad | Unidades de Transporte | > 2 a ≤ 5 | > 5 a ≤ 10 | > 10 |  |  |  | 66 |
 | 13 | Transporte de pasajeros marítimo y de cabotaje. (5011) | Empresa de cruceros | Cantidad | Unidades de Transporte |  |  |  | > 1 |  |  | 66 |
 | 14 | Transporte de carga marítimo y de cabotaje. (5012) | Empresas navieras. | Cantidad | Unidades de Transporte |  |  |  | > 1 |  |  | 66 |
-| 15 | Transporte de carga por carretera. (4923) | Empresas dedicadas al transporte terrestre de minerales metálicos y no metálicos (incluye el taller de mantenimiento y báscula). | Cantidad | Unidades de Transporte |  | ≤ 10 | > 10 |  |  | < | 66 |
+| 15 | Transporte de carga por carretera. (4923) | Empresas dedicadas al transporte terrestre de minerales metálicos y no metálicos (incluye el taller de mantenimiento y báscula). | Cantidad | Unidades de Transporte |  | ≤ 10 | > 10 |  |  |  | 66 |
 
 ## 10. INFRAESTRUCTURA, CONSTRUCCIÓN Y VIVIENDA
 
@@ -1001,7 +1001,7 @@
 
 | No. | Actividad (CIIU) | Descripción | Factor | Unidad | C | C con PGA | B2 | B1 | A | Nota | Pág. |
 |---|---|---|---|---|---|---|---|---|---|---|---|
-| 1 | Captación, tratamiento y distribución de agua. (3600) | Obras de captación, conducción, tratamiento, almacenamiento y distribución de agua potable, en aguas superficiales. | Volumen | Metros cúbicos / día |  |  | ≤ 120 | > 120 |  | <= Con estudio hidrológico. | 78 |
+| 1 | Captación, tratamiento y distribución de agua. (3600) | Obras de captación, conducción, tratamiento, almacenamiento y distribución de agua potable, en aguas superficiales. | Volumen | Metros cúbicos / día |  |  | ≤ 120 | > 120 |  | Con estudio hidrológico. | 78 |
 | 2 | Captación, tratamiento y distribución de agua. (3600) | Obras de captación, conducción, tratamiento, almacenamiento y distribución de agua potable en manantiales o nacimientos. | Volumen | Metros cúbicos / día |  |  | > 0 |  |  | Con estudio hidrológico. | 78 |
 | 3 | Captación, tratamiento y distribución de agua. (3600) | Obras de captación, tratamiento y distribución de agua potable, de las aguas subterráneas (pozos mecánicos). | Volumen | Metros cúbicos / día |  | ≤ 10 | > 10 |  |  | Con estudio hidrogeológico | 78 |
 | 4 | Captación, tratamiento y distribución de agua. (3600) | Pozo artesanal. | Volumen | Metros cúbicos / día | > 1 |  |  |  |  |  | 79 |
@@ -1063,7 +1063,7 @@
 | No. | Actividad (CIIU) | Descripción | Factor | Unidad | C | C con PGA | B2 | B1 | A | Nota | Pág. |
 |---|---|---|---|---|---|---|---|---|---|---|---|
 | 1 | Acuicultura de agua dulce. (0322) | Producción de plantas acuáticas ornamentales para fines de conservación. | Espejo de agua | Hectáreas | > 0 |  |  |  |  | Únicamente con opinión favorable de CONAP. | 82 |
-| 2 | Acuicultura marina. (0321) | Producción da peces de mar, así como otras aspados marinas en estanques para fines de conservación (peces ornamentales. crustáceos, moluscos). | Área/negrita] | Hectáreas | ≤ 2 |  | > 2 a ≤ 5 |  |  | >5/negrita] Cuando aplique, debe contar con autorización de CONAP.; ⚠ B2 termina en 5 y no hay categoría para valores mayores | 82 |
+| 2 | Acuicultura marina. (0321) | Producción da peces de mar, así como otras aspados marinas en estanques para fines de conservación (peces ornamentales. crustáceos, moluscos). | Área/negrita] | Hectáreas | ≤ 2 |  | > 2 a ≤ 5 | > 5 |  | Cuando aplique, debe contar con autorización de CONAP. | 82 |
 | 3 | Actividades de jardines botánicos y zoológicos y reservas naturales. (9103) | Centros o áreas de róscalo y rehabilitación de fauna acuática. | Cantidad | Especie | ≤ 20 |  | > 20 |  | > 100 | Únicamente con opinión favorable de CONAP.; ⚠ B2 no tiene máximo y luego sigue A | 82 |
 | 4 | Acuicultura de agua dulce. (322) | Criaderos de anfibios y reptiles con fines de conservación. | Área | Hectáreas | ≤ 2 |  | > 2 a ≤ 5 | > 5 |  | Únicamente con opinión favorable de CONAP. | 82 |
 | 5 | Actividades de jardines botánicos y zoológicos y reservas naturales. (9103) | Acuarios quo contemplen especies oxálicos. | Cantidad | Especie | ≤ 20 |  | > 20 |  |  | Únicamente con opinión favorable de CONAP. | 82 |

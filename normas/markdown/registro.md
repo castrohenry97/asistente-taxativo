@@ -15,7 +15,7 @@
 | 2 | Cultivo de especias y de plantas aromáticas, medicinales y farmacéuticas. (0128) | Siembra, producción y cosecha de especies y plantas aromáticas. | Área de producción agrícola | Hectárea | ≤ 45 |  | 3 |
 | 3 | Cultivo de especias y de plantas aromáticas, medicinales y farmacéuticas. (0128) | Siembra, producción y cosecha de plantas medicinales. | Área de producción agrícola | Hectárea | ≤ 45 |  | 3 |
 | 4 | Cultivo de especias y de plantas aromáticas, medicinales y farmacéuticas. (0128) | Siembra, producción y cosecha de plantas utilizadas para producir insecticidas y preparar fungicidas. | Área de producción agrícola | Hectárea | ≤ 45 |  | 3 |
-| 5 | Cultivo de plantas con las que se preparan bebidas. (0127) | Siembra, producción y cosecha de café. | Área de producción agrícola FACTOR DE | Hectárea | ≤ 10 |  | 3 |
+| 5 | Cultivo de plantas con las que se preparan bebidas. (0127) | Siembra, producción y cosecha de café. | Área de producción agrícola | Hectárea | ≤ 10 |  | 3 |
 
 ## Sector Producción Animal
 
@@ -45,21 +45,21 @@
 | 22 | Cría de otros animales. (0149) | Apicultura. | Cantidad | Colmenas | ≤ 100 | Permiso del MAGA/CONAP | 6 |
 | 23 | Pesca. (031) | Pesca artesanal y de subsistencia. | Cantidad | Embarcaciones | ≤ 2 |  | 6 |
 | 24 | Pesca. (031) | Pesca de pequeña escala. | Cantidad | Embarcaciones | ≤ 2 |  | 6 |
-| 25 | Pesca. Con pr (031ue)) | Pesca de medíana escala. evia autorización de | Cantidad l INAB o CON FACTOR DE | Embarcaciones AP (cuando apliq | ≤ 2 |  | 6 |
+| 25 | Pesca. (031) | Pesca de medíana escala. | Cantidad | Embarcaciones | ≤ 2 |  | 6 |
 
 ## Sector Silvicultura
 
 | No. | Actividad (CIIU) | Descripción | Factor | Unidad | CR | Nota | Pág. |
 |---|---|---|---|---|---|---|---|
-| 1 | Propagación de plantas. (0130) | Establecimiento y operación de viveros forestales. | Área | Metros cuadrados | > 0 |  | 6 |
-| 2 | Extracción de madera. (0220) | Establecimiento de proyectos de reforestación para el aprovechamiento de productos y sub productos forestales de especies nativas o endémicas. | Área | Metros cuadrados | > 0 |  | 6 |
-| 3 | Cultivo de otras plantas perennes. (0129) | Siembra y producción de especies forestales con incentivos forestales. | Área | Metros cuadrados | > 0 |  | 6 |
-| 4 | Propagación de plantas. (0130) | Viveros forestales. | Área | Metros cuadrados | > 0 |  | 6 |
-| 5 | Extracción de madera. (0220) | Establecimiento, manejo y aprovechamiento de especies forestales en bosques naturales o plantaciones de latifoliados, coníferas y/o mixtos (incluye salvamento, saneamiento, sanitarias y con fines científicos). | Área | Hectárea | > 0 |  | 6 |
-| 6 | Recolección de productos forestales distintos de la madera. (0230) | Actividades de establecimiento y manejo de fuentes semilleras para el aprovechamiento de material vegetativo y semillas de especies forestales en bosques naturales y/o plantaciones. | Área | Hectárea | > 0 |  | 7 |
-| 7 | Recolección de productos forestales distintos de la madera. (0230) | Actividades de recolección de productos forestales distintos de la madera (se excluye hule). | Área | Hectárea | > 0 |  | 7 |
-| 8 | Recolección de productos forestales distintos de la madera. (0230) | Actividades de aprovechamiento de xate en condiciones de sombra artificial. | Área | Hectárea | > 0 |  | 7 |
-| 9 | Recolección de productos forestales distintos de la madera. (0230) | Actividades de aprovechamiento de xate en condiciones de bosque natural. SECTO | Área R MINERAL FACTOR DE | Hectárea | > 0 |  | 7 |
+| 1 | Propagación de plantas. (0130) | Establecimiento y operación de viveros forestales. | Área | Metros cuadrados | > 0 | Con previa autorización del INAB o CONAP (cuando aplique) | 6 |
+| 2 | Extracción de madera. (0220) | Establecimiento de proyectos de reforestación para el aprovechamiento de productos y sub productos forestales de especies nativas o endémicas. | Área | Metros cuadrados | > 0 | Con previa autorización del INAB o CONAP (cuando aplique) | 6 |
+| 3 | Cultivo de otras plantas perennes. (0129) | Siembra y producción de especies forestales con incentivos forestales. | Área | Metros cuadrados | > 0 | Con previa autorización del INAB o CONAP (cuando aplique) | 6 |
+| 4 | Propagación de plantas. (0130) | Viveros forestales. | Área | Metros cuadrados | > 0 | Con previa autorización del INAB o CONAP (cuando aplique) | 6 |
+| 5 | Extracción de madera. (0220) | Establecimiento, manejo y aprovechamiento de especies forestales en bosques naturales o plantaciones de latifoliados, coníferas y/o mixtos (incluye salvamento, saneamiento, sanitarias y con fines científicos). | Área | Hectárea | > 0 | Con previa autorización del INAB o CONAP (cuando aplique) | 6 |
+| 6 | Recolección de productos forestales distintos de la madera. (0230) | Actividades de establecimiento y manejo de fuentes semilleras para el aprovechamiento de material vegetativo y semillas de especies forestales en bosques naturales y/o plantaciones. | Área | Hectárea | > 0 | Con previa autorización del INAB o CONAP (cuando aplique) | 7 |
+| 7 | Recolección de productos forestales distintos de la madera. (0230) | Actividades de recolección de productos forestales distintos de la madera (se excluye hule). | Área | Hectárea | > 0 | Con previa autorización del INAB o CONAP (cuando aplique) | 7 |
+| 8 | Recolección de productos forestales distintos de la madera. (0230) | Actividades de aprovechamiento de xate en condiciones de sombra artificial. | Área | Hectárea | > 0 | Con previa autorización del INAB o CONAP (cuando aplique) | 7 |
+| 9 | Recolección de productos forestales distintos de la madera. (0230) | Actividades de aprovechamiento de xate en condiciones de bosque natural. | Área | Hectárea | > 0 | Con previa autorización del INAB o CONAP (cuando aplique) | 7 |
 
 ## Sector Mineral
 
@@ -75,7 +75,7 @@
 | 8 | Actividades de apoyo para la explotación de otras minas y canteras. (0990) | Reconocimiento de minerales radioactivos. | Área | Kilómetros cuadrados | > 0 |  | 8 |
 | 9 | Actividades de apoyo para la explotación de otras minas y canteras. (0990) | Exploración superficial de minerales radioactivos (recolección manual de muestras, observación de cortes existentes, levantamiento topográfico). | Área | Kilómetros cuadrados | > 0 |  | 8 |
 | 10 | Actividades de apoyo para la explotación de otras minas y canteras. (0990) | Reconocimiento de tierras raras. | Área | Kilómetros cuadrados | > 0 |  | 8 |
-| 11 | Actividades de apoyo para la explotación de otras minas y canteras. (0990) | Exploración superficial de tierras raras (recolección manual de muestras, observación de cortes existentes, levantamiento topográfico). SECTO | Área R INDUSTRIA FACTOR DE | Kilómetros cuadrados | > 0 |  | 8 |
+| 11 | Actividades de apoyo para la explotación de otras minas y canteras. (0990) | Exploración superficial de tierras raras (recolección manual de muestras, observación de cortes existentes, levantamiento topográfico). | Área | Kilómetros cuadrados | > 0 |  | 8 |
 
 ## Sector Industria
 
@@ -108,13 +108,13 @@
 | 25 | Fabricación de prendas de vestir, excepto prendas de piel. (1410) | Sastrerías. | Cantidad | Empleados | ≤ 5 |  | 11 |
 | 26 | Otras industrias manufactureras n.c.p. (3290) | Empresas relacionadas con actividades de fabricación de velas y candelas. | Cantidad | Personas | ≤ 5 |  | 11 |
 | 27 | Fabricación de productos de porcelana y de cerámica. (2393) | Fabricación de productos de porcelana y de cerámica. | Cantidad | Personas | ≤ 10 |  | 11 |
-| 28 | Corte, talla y acabado de la piedra. (2396) | Empresas relacionadas con actividades de corte, tallado y acabado de roca. SECTO | Cantidad R ENERGÍA FACTOR DE | Personas | ≤ 5 |  | 11 |
+| 28 | Corte, talla y acabado de la piedra. (2396) | Empresas relacionadas con actividades de corte, tallado y acabado de roca. | Cantidad | Personas | ≤ 5 |  | 11 |
 
 ## Sector Energía
 
 | No. | Actividad (CIIU) | Descripción | Factor | Unidad | CR | Nota | Pág. |
 |---|---|---|---|---|---|---|---|
-| 1 | Instalaciones de fontanería, calefacción y aire acondicionado. (4322) | Instalación de paneles fotovoltaicos y térmicos para consumo propio. | Potencia FACTOR DE | Kilowatts | > 0 |  | 11 |
+| 1 | Instalaciones de fontanería, calefacción y aire acondicionado. (4322) | Instalación de paneles fotovoltaicos y térmicos para consumo propio. | Potencia | Kilowatts | > 0 |  | 11 |
 
 ## Sector Telecomunicaciones
 
@@ -127,7 +127,7 @@
 | 5 | Comunicaciones Inalámbricas. (6120) | Empresas que se dediquen a la transmisión de voz, datos, texto, sonido y video para telecomunicaciones inalámbricas (únicamente instalación del equipo sin incluir equipo de refrigeración y/o motogenerador). | Altura | Metros lineales | ≤ 18 |  | 12 |
 | 6 | Comunicaciones Inalámbricas. (6120) | Mástil retráctil (de uso temporal). | Unidad | Unidad mástil | > 1 |  | 13 |
 | 7 | Telecomunicaciones. (61) | Casetas en propiedad pública y privada para equipos de telecomunicación. | Cantidad | Casetas | > 1 |  | 13 |
-| 8 | Telecomunicaciones. (61) | Armarios en propiedad pública y privada para equipos de telecomunicación. SECTO | Cantidad R SERVICIOS FACTOR DE | Armarios | > 1 |  | 13 |
+| 8 | Telecomunicaciones. (61) | Armarios en propiedad pública y privada para equipos de telecomunicación. | Cantidad | Armarios | > 1 |  | 13 |
 
 ## Sector Servicios
 
@@ -179,7 +179,7 @@
 | 44 | Investigaciones y desarrollo experimental en el campo de las ciencias naturales y la ingeniería. (7210) | Levantamientos hidrográficos y oceanográficos, en aguas de jurisdicción nacional (aguas interiores, mar territorial, zona contigua y zona económica exclusiva). | Cantidad | Personas | > 1 |  | 18 |
 | 45 | Venta al por menor de otros productos nuevos en comercios especializados. (4773) | Florerías. | Área | Metros cuadrados | > 0 |  | 18 |
 | 46 | Actividades de restaurantes y de servicios móvil de comidas. (5610) | Venta al por menor de helados (heladerías). | Área | Metros cuadrados | > 1 |  | 18 |
-| 47 | Actividades veterinarias. (7500) | Programas de atención médica y control de animales domésticos. | Área a intervenir FACTOR DE | Metros Cuadrados | > 0 |  | 18 |
+| 47 | Actividades veterinarias. (7500) | Programas de atención médica y control de animales domésticos. | Área a intervenir | Metros Cuadrados | > 0 |  | 18 |
 
 ## Sector Infraestructura
 
@@ -194,7 +194,7 @@
 | 7 | Demolición. (4311) | Actividades de demolición y desmontaje. | Volumen | Metros Cúbicos | ≤ 20 |  | 19 |
 | 8 | Construcción de edificios. (4100) | Casetas, kioskos y garitas. | Área a intervenir | Metros Cuadrados | ≤ 500 |  | 19 |
 | 9 | Construcción de edificios. (4100) | Locales comerciales. | Cantidad | Locales | ≤ 3 |  | 19 |
-| 10 | Actividades de organizaciones religiosas. (9491) | Iglesias, cultos, entidades y asociaciones de carácter religioso con o sin actividades complementarias y/o conexas. | Área de ocupación | Metros Cuadrados de la nave principal | ≤ 750 | Con la infraestructura para las actividades complementarias y/o conexas que no excedan de m2. | 19 |
+| 10 | Actividades de organizaciones religiosas. (9491) | Iglesias, cultos, entidades y asociaciones de carácter religioso con o sin actividades complementarias y/o conexas. | Área de ocupación | Metros Cuadrados de la nave principal | ≤ 1,500 | Con la infraestructura para las actividades complementarias y/o conexas que no excedan de <=750 m2. | 19 |
 | 11 | Publicidad. (7310) | Rótulos, vallas publicitarias y/o tótems de publicidad y/o señalización. | Altura desde la base superficial | Metros lineales | ≤ 15 |  | 19 |
 | 12 | Construcción de edificios. (4100) | Viviendas unifamiliares o bifamiliares. | Área a intervenir | Metros Cuadrados | ≤ 500 |  | 19 |
 | 13 | Construcción de edificios. (4100) | Viviendas multifamiliares. | Cantidad | Familias | ≤ 2 |  | 19 |
@@ -209,7 +209,7 @@
 | 22 | Terminación y acabado de edificios. (4330) | Actividades de remozamiento, estética y re- decoración (en fachadas, muros internos, techos, entre otros). | Área a intervenir | Metros Cuadrados | > 0 |  | 20 |
 | 23 | Construcción de edificios. (4100) | Actividades de remodelación, remozamiento, estética y re- decoración y/o mejoramiento de infraestructura de inversión pública. | Área | Metros Cuadrados | > 0 |  | 20 |
 | 24 | Construcción de edificios. (4100) | Rutas de evacuación. | Área a intervenir | Metros cuadrados | > 0 |  | 20 |
-| 25 | Actividades de museos. (9102) | Museos. | Cantidad FACTOR DE | Niveles | > 0 |  | 20 |
+| 25 | Actividades de museos. (9102) | Museos. | Cantidad | Niveles | > 0 |  | 20 |
 
 ## Sector Saneamiento
 
@@ -223,7 +223,7 @@
 | 6 | Captación, tratamiento y distribución de agua. (3600) | Depósitos para almacenamiento de agua potable (tinacos). | Volumen | Litros | ≤ 3,000 |  | 21 |
 | 7 | Captación, tratamiento y distribución de agua. (3600) | Proyectos de captación, tratamiento y distribución de agua de lluvia y/o neblina. | Volumen | Litros / segundo | > 0 |  | 21 |
 | 8 | Construcción de proyectos de servicio público. (4220) | Aljibes familiares. | Área a intervenir | Metros Cuadrados | > 0 |  | 21 |
-| 9 | Actividades de servicios a edificios y de paisajismo (81) | Limpieza y Ornato. SECT | Peso OR SALUD FACTOR DE | Tonelada / día | > 0 |  | 21 |
+| 9 | Actividades de servicios a edificios y de paisajismo (81) | Limpieza y Ornato. | Peso | Tonelada / día | > 0 |  | 21 |
 
 ## Sector Salud
 
