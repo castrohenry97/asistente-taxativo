@@ -15,11 +15,11 @@
 | No. | Actividad (CIIU) | Descripción | Factor | Unidad | C | C con PGA | B2 | B1 | A | Nota | Pág. |
 |---|---|---|---|---|---|---|---|---|---|---|---|
 | 1 | Cultivo de caña de azúcar. (0114) | Siembra, producción y cosecha de caña de azúcar (producción agrícola de ingenios). | Cuenca hidrográfica | Hectárea |  |  |  |  | > 1 | A) Cumplir con los lineamientos de la Guía Ambiental para el Sector de la Caña de Azúcar,según el Acuerdo Ministerial vigente. B) Cuando una finca corresponda a dos cuencas hidrográficas se situará en la que contenga mayor número de área. | 2 |
-| 2 | Cultivo de caña de cosecha de caña de (Cumplircon) | Siembra, producción y producción azúcar (productores independientes). | Área de Hectárea agrícola. | 0114 |  | ≤ 250 | > 250 a ≤ 600 | > 600 |  | los lineamientos de la Guía Ambiental para el Sector de la Caña de Azúcar,Según el Acuerdo azúcar. Ministerial vigente. | 2 |
+| 2 | Cultivo de caña de cosecha de caña de (0114) | Siembra, producción y producción azúcar (productores independientes). |  | Área de Hectárea agrícola. |  | ≤ 250 | > 250 a ≤ 600 | > 600 |  | los lineamientos de la Guía Ambiental para el Sector de la Caña de Azúcar,Según el Acuerdo azúcar. Ministerial vigente. | 2 |
 | 3 | Cultivo de frutas tropicales y subtropicales. (0122) | Siembra, producción y cosecha de banano. | Área de producción agrícola | Hectárea |  |  | ≤ 35 | > 35 a ≤ 500 | > 500 |  | 2 |
 | 4 | Cultivo de frutas tropicales y subtropicales. (0122) | Siembra, producción y cosecha de plátano. | Área de producción agrícola | Hectárea |  | ≤ 35 | > 35 |  |  |  | 2 |
 | 5 | Cultivo de plantas con las que se preparan bebidas. (0127) | Siembra, producción y Cosecha de té. | Área de producción agrícola | Hectárea |  | > 45 |  |  |  |  | 2 |
-| 6 | C ultivo de frutos (<=45) | Siembra, producción y producción Cosecha de palma de aceite. | Área de Hectárea agrícola | 0126 |  | > 45 | ⚠ 500 y >500 |  |  | oleaginosos.; ⚠ B2: 500 y >500 | 2 |
+| 6 | C ultivo de frutos (0126) | Siembra, producción y cosecha de palma de aceite. | Área de producción agrícola | Hectárea |  | > 45 | ⚠ 500 y >500 |  |  | oleaginosos.; ⚠ B2: 500 y >500 | 2 |
 | 7 | Cultivo de cereales (excepto arroz), legumbres y semillas oleaginosas. (0111) | Siembra, producción y cosecha de soya. | Área de producción agrícola | Hectárea | ≤ 45 |  | > 45 a ≤ 300 | > 300 |  |  | 2 |
 | 8 | Cultivo de tabaco (0115) | Siembra, producción y cosecha de tabaco. | Área de producción agrícola | Hectárea | ≤ 10 | > 10 a ≤ 20 | > 20 |  |  |  | 2 |
 

@@ -3,41 +3,41 @@
   "listado": {
    "nombre": "Listado taxativo",
    "estado": "vigente",
-   "revisado": "2026-12-31T21:33:26+00:00",
+   "revisado": "2026-12-31T21:51:55+00:00",
    "sha": "97a1bbc4d7c8bbc5edb2eed1ea6baae187dbf8034a30a8bfe2e09b2fcd13b527",
    "num": "402-2021",
    "url": "https://marn.gob.gt/wp-content/uploads/2026/08/15.1.-LISTADO-TAXATIVO-AM-402-2021-1-2.pdf",
    "fecha": "2026-08-17",
    "filas": 773,
    "avisos": 41,
-   "aplicado": "2026-12-31T21:31:50+00:00",
-   "lector": 2
+   "aplicado": "2026-12-31T21:51:55+00:00",
+   "lector": 3
   },
   "registro": {
    "nombre": "Actividades de registro",
    "estado": "vigente",
-   "revisado": "2026-12-31T21:33:26+00:00",
+   "revisado": "2026-12-31T21:51:55+00:00",
    "sha": "8395aa8f8fb6175e16073fceaa8365277f520133e0636dd401d7ed953c2c359c",
    "num": "RA-10-2021",
    "url": "https://marn.gob.gt/wp-content/uploads/2026/08/LISTADO-TAXATIVO-RA-10-2021.pdf",
    "fecha": "2026-08-20",
    "filas": 172,
    "avisos": 0,
-   "aplicado": "2026-12-31T21:31:50+00:00",
-   "lector": 2
+   "aplicado": "2026-12-31T21:51:55+00:00",
+   "lector": 3
   },
   "recsa": {
    "nombre": "RECSA",
    "estado": "vigente",
-   "revisado": "2026-12-31T21:33:26+00:00",
+   "revisado": "2026-12-31T21:51:55+00:00",
    "sha": "a705e4a1ada5f0550363ec83965c960dfbc845f9ebf9f57623c1d3c417d1c0fd",
    "num": "137-2016",
    "url": "https://marn.gob.gt/wp-content/uploads/2026/07/16.-Reglamento-de-Evaluacion-Contro-y-Seguimiento-Ambiental-AG-No.-137-2016.pdf",
    "fecha": "2026-07-15",
    "filas": 0,
    "avisos": 0,
-   "aplicado": "2026-12-31T21:31:50+00:00",
-   "lector": 2
+   "aplicado": "2026-12-31T21:51:55+00:00",
+   "lector": 3
   }
  },
  "vistos": {
@@ -87,6 +87,6 @@
    "cambios": []
   }
  ],
- "revisado": "2026-12-31T21:33:26+00:00",
+ "revisado": "2026-12-31T21:51:55+00:00",
  "novedades": []
 }
