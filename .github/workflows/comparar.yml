@@ -12,6 +12,7 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - run: |
+          mkdir -p comparacion
           B=https://marn.gob.gt/wp-content/uploads/2026/03
           curl -fsSL -A "AsistenteTaxativo/0.1" -o comparacion/204-2019.pdf $B/Acuerdo-Ministerial-No.-204-2019.pdf
           curl -fsSL -A "AsistenteTaxativo/0.1" -o comparacion/264-2019.pdf $B/Acuerdo-Ministerial-No.-264-2019-Reforma-AM-204-2019.pdf
